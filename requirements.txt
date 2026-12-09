@@ -1,0 +1,5 @@
+# Python 3.9 - 3.12 (mediapipe chưa hỗ trợ API mp.solutions trên Python 3.13/3.14)
+opencv-python>=4.8,<5
+mediapipe==0.10.21
+numpy>=1.24,<2
+pygame>=2.5
